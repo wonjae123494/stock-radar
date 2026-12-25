@@ -1,0 +1,1169 @@
+{
+ "base_date": "2026-12-24",
+ "quote_time": "2026-12-24 종가",
+ "flow_dates": [
+  "12-21",
+  "12-22",
+  "12-23",
+  "12-24"
+ ],
+ "stocks": [
+  {
+   "name": "LG씨엔에스",
+   "code": "064400",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     320.3,
+     65.2
+    ],
+    "12-22": [
+     40.8,
+     20.9
+    ],
+    "12-23": [
+     147.7,
+     -31.6
+    ],
+    "12-24": [
+     466.6,
+     351.2
+    ]
+   },
+   "price": 104700,
+   "chg": 7.38,
+   "w52l": 55400,
+   "w52h": 153300,
+   "per": 23.04,
+   "pbr": 3.46,
+   "div": 1.77,
+   "eps": 4549.0,
+   "cap": 10.2,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 90.4,
+   "score_parts": {
+    "size": 19.2,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 1381,
+   "both_days": 3,
+   "days": 4,
+   "pos": 50,
+   "divergence": false,
+   "rank": 1
+  },
+  {
+   "name": "NAVER",
+   "code": "035420",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     224.4,
+     95.9
+    ],
+    "12-22": [
+     36.1,
+     21.4
+    ],
+    "12-23": [
+     27.3,
+     128.6
+    ],
+    "12-24": [
+     32.1,
+     109.6
+    ]
+   },
+   "price": 158800,
+   "chg": 0.89,
+   "w52l": 144900,
+   "w52h": 304000,
+   "per": 12.18,
+   "pbr": 0.86,
+   "div": 1.66,
+   "eps": 13009.0,
+   "cap": 25.2,
+   "warn": null,
+   "why": "52주 밴드 하단 6%의 극단적 낙폭과대 — 6월 엔비디아 AI 팩토리 기대 급등분이 전부 되돌려진 자리. KB증권 '비중 확대 유효 구간' 목표가 33만원(현재가 대비 +70%). 반등일(7/10) 외국인 +373억 복귀.",
+   "strategy": "낙폭과대 + 증권가 저가 매수 의견 구간. AI 사업 실적 기여가 늦어진다는 점이 낙폭의 원인이므로 분할로 길게 접근.",
+   "drop_why": null,
+   "score_total": 84.4,
+   "score_parts": {
+    "size": 9.4,
+    "persist": 25.0,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 675,
+   "both_days": 4,
+   "days": 4,
+   "pos": 9,
+   "divergence": false,
+   "rank": 2
+  },
+  {
+   "name": "현대차",
+   "code": "005380",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     1013.2,
+     488.9
+    ],
+    "12-22": [
+     -468.2,
+     472.0
+    ],
+    "12-23": [
+     -146.8,
+     238.2
+    ],
+    "12-24": [
+     -46.3,
+     277.7
+    ]
+   },
+   "price": 326000,
+   "chg": 2.84,
+   "w52l": 240500,
+   "w52h": 783000,
+   "per": 9.05,
+   "pbr": 0.74,
+   "div": 3.06,
+   "eps": 36088.0,
+   "cap": 66.4,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 73.8,
+   "score_parts": {
+    "size": 25.0,
+    "persist": 13.8,
+    "today": 5,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 1829,
+   "both_days": 1,
+   "days": 4,
+   "pos": 16,
+   "divergence": false,
+   "rank": 3
+  },
+  {
+   "name": "LIG디펜스앤에어로스페이스",
+   "code": "079550",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     231.5,
+     29.6
+    ],
+    "12-22": [
+     -28.1,
+     194.5
+    ],
+    "12-23": [
+     33.3,
+     1.6
+    ],
+    "12-24": [
+     37.2,
+     44.6
+    ]
+   },
+   "price": 429500,
+   "chg": -2.05,
+   "w52l": 280000,
+   "w52h": 1118000,
+   "per": 37.1,
+   "pbr": 6.58,
+   "div": 0.69,
+   "eps": 11604.0,
+   "cap": 9.5,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 73.8,
+   "score_parts": {
+    "size": 7.6,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 544,
+   "both_days": 3,
+   "days": 4,
+   "pos": 18,
+   "divergence": true,
+   "rank": 4
+  },
+  {
+   "name": "SK",
+   "code": "034730",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     126.7,
+     39.6
+    ],
+    "12-22": [
+     -135.6,
+     151.5
+    ],
+    "12-23": [
+     -3.0,
+     56.6
+    ],
+    "12-24": [
+     32.1,
+     149.5
+    ]
+   },
+   "price": 533000,
+   "chg": -0.74,
+   "w52l": 243000,
+   "w52h": 883000,
+   "per": 18.31,
+   "pbr": 1.16,
+   "div": 1.51,
+   "eps": 29000.0,
+   "cap": 38.5,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 73.3,
+   "score_parts": {
+    "size": 5.8,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 417,
+   "both_days": 2,
+   "days": 4,
+   "pos": 45,
+   "divergence": true,
+   "rank": 5
+  },
+  {
+   "name": "SK텔레콤",
+   "code": "017670",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     1.6,
+     8.9
+    ],
+    "12-22": [
+     106.9,
+     -87.5
+    ],
+    "12-23": [
+     118.5,
+     -54.5
+    ],
+    "12-24": [
+     130.2,
+     100.8
+    ]
+   },
+   "price": 76000,
+   "chg": 3.4,
+   "w52l": 52600,
+   "w52h": 139500,
+   "per": 41.64,
+   "pbr": 1.26,
+   "div": 2.18,
+   "eps": 1825.0,
+   "cap": 16.3,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 72.0,
+   "score_parts": {
+    "size": 4.5,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 325,
+   "both_days": 2,
+   "days": 4,
+   "pos": 27,
+   "divergence": false,
+   "rank": 6
+  },
+  {
+   "name": "한국가스공사",
+   "code": "036460",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     24.6,
+     45.2
+    ],
+    "12-22": [
+     64.7,
+     -0.2
+    ],
+    "12-23": [
+     41.8,
+     73.8
+    ],
+    "12-24": [
+     57.8,
+     37.8
+    ]
+   },
+   "price": 37550,
+   "chg": 0.54,
+   "w52l": 31150,
+   "w52h": 45700,
+   "per": 25.7,
+   "pbr": 0.3,
+   "div": 3.07,
+   "eps": 1463.0,
+   "cap": 3.5,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 71.0,
+   "score_parts": {
+    "size": 4.8,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 346,
+   "both_days": 3,
+   "days": 4,
+   "pos": 44,
+   "divergence": false,
+   "rank": 7
+  },
+  {
+   "name": "카카오",
+   "code": "035720",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     124.4,
+     26.9
+    ],
+    "12-22": [
+     54.3,
+     19.5
+    ],
+    "12-23": [
+     43.1,
+     -3.7
+    ],
+    "12-24": [
+     43.7,
+     24.8
+    ]
+   },
+   "price": 30850,
+   "chg": 0.49,
+   "w52l": 28300,
+   "w52h": 64500,
+   "per": 27.64,
+   "pbr": 1.21,
+   "div": 0.24,
+   "eps": 1118.0,
+   "cap": 13.7,
+   "warn": null,
+   "why": "DB증권 '실적은 양호한데 주가는 바닥' — 2Q 영업이익 +17% 증가 전망에 52주 밴드 8% 최저권. 반등일(7/10) 외국인 +293억 대량 유입, 3/4일 쌍끌이.",
+   "strategy": "7/25 2분기 실적 발표 전후 변동성 예상 — 실적 확인 전 소분할, 확인 후 비중 확대.",
+   "drop_why": null,
+   "score_total": 70.9,
+   "score_parts": {
+    "size": 4.6,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 333,
+   "both_days": 3,
+   "days": 4,
+   "pos": 7,
+   "divergence": false,
+   "rank": 8
+  },
+  {
+   "name": "SK스퀘어",
+   "code": "402340",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     -179.1,
+     474.1
+    ],
+    "12-22": [
+     -141.7,
+     -305.4
+    ],
+    "12-23": [
+     -132.2,
+     148.7
+    ],
+    "12-24": [
+     346.3,
+     345.8
+    ]
+   },
+   "price": 712000,
+   "chg": 2.01,
+   "w52l": 312500,
+   "w52h": 2189000,
+   "per": 10.7,
+   "pbr": 3.41,
+   "div": null,
+   "eps": 66713.0,
+   "cap": 94.2,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 66.5,
+   "score_parts": {
+    "size": 7.7,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 556,
+   "both_days": 1,
+   "days": 4,
+   "pos": 21,
+   "divergence": false,
+   "rank": 9
+  },
+  {
+   "name": "삼성에스디에스",
+   "code": "018260",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     63.5,
+     64.6
+    ],
+    "12-22": [
+     74.0,
+     17.2
+    ],
+    "12-23": [
+     54.0,
+     0.6
+    ],
+    "12-24": [
+     -85.8,
+     468.3
+    ]
+   },
+   "price": 305500,
+   "chg": 5.53,
+   "w52l": 146100,
+   "w52h": 388500,
+   "per": 31.16,
+   "pbr": 2.39,
+   "div": 1.04,
+   "eps": 9819.0,
+   "cap": 23.7,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 65.4,
+   "score_parts": {
+    "size": 9.1,
+    "persist": 21.2,
+    "today": 5,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 656,
+   "both_days": 3,
+   "days": 4,
+   "pos": 66,
+   "divergence": false,
+   "rank": 10
+  },
+  {
+   "name": "현대오토에버",
+   "code": "307950",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     -3.0,
+     220.4
+    ],
+    "12-22": [
+     -5.4,
+     -3.9
+    ],
+    "12-23": [
+     -17.2,
+     2.3
+    ],
+    "12-24": [
+     39.0,
+     158.0
+    ]
+   },
+   "price": 498500,
+   "chg": 8.72,
+   "w52l": 255500,
+   "w52h": 1066000,
+   "per": 75.14,
+   "pbr": 7.42,
+   "div": 0.38,
+   "eps": 6654.0,
+   "cap": 13.7,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 64.2,
+   "score_parts": {
+    "size": 5.4,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 390,
+   "both_days": 1,
+   "days": 4,
+   "pos": 30,
+   "divergence": false,
+   "rank": 11
+  },
+  {
+   "name": "아주IB투자",
+   "code": "027360",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     4.1,
+     1.1
+    ],
+    "12-22": [
+     -8.2,
+     -0.5
+    ],
+    "12-23": [
+     -6.7,
+     0.4
+    ],
+    "12-24": [
+     48.5,
+     10.6
+    ]
+   },
+   "price": 5090,
+   "chg": 21.48,
+   "w52l": 2205,
+   "w52h": 19950,
+   "per": 73.71,
+   "pbr": 2.32,
+   "div": 1.36,
+   "eps": 70.0,
+   "cap": 0.6,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 63.2,
+   "score_parts": {
+    "size": 0.7,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 49,
+   "both_days": 2,
+   "days": 4,
+   "pos": 16,
+   "divergence": false,
+   "rank": 12
+  },
+  {
+   "name": "삼성전기",
+   "code": "009150",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     260.9,
+     461.0
+    ],
+    "12-22": [
+     -782.9,
+     -337.2
+    ],
+    "12-23": [
+     -305.4,
+     -348.4
+    ],
+    "12-24": [
+     153.5,
+     390.8
+    ]
+   },
+   "price": 932000,
+   "chg": -0.43,
+   "w52l": 250000,
+   "w52h": 2417000,
+   "per": 100.59,
+   "pbr": 7.44,
+   "div": 0.25,
+   "eps": 9345.0,
+   "cap": 70.2,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 62.5,
+   "score_parts": {
+    "size": 0.0,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": -508,
+   "both_days": 2,
+   "days": 4,
+   "pos": 31,
+   "divergence": false,
+   "rank": 13
+  },
+  {
+   "name": "LS ELECTRIC",
+   "code": "010120",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     -40.3,
+     49.6
+    ],
+    "12-22": [
+     35.6,
+     -28.1
+    ],
+    "12-23": [
+     -11.8,
+     62.0
+    ],
+    "12-24": [
+     45.2,
+     35.5
+    ]
+   },
+   "price": 155800,
+   "chg": -0.51,
+   "w52l": 90000,
+   "w52h": 335000,
+   "per": 80.92,
+   "pbr": 11.21,
+   "div": 0.38,
+   "eps": 1929.0,
+   "cap": 23.4,
+   "warn": null,
+   "why": "7/9~7/10 연속 쌍끌이. AI 데이터센터발 전력기기 수요 기대가 이어지는 업종 대표주. 7/10 +6.9% 급등.",
+   "strategy": "업종 모멘텀은 유효하나 PER 105배·52주 53% — 기대가 상당 부분 반영된 가격. 소분할.",
+   "drop_why": null,
+   "score_total": 60.8,
+   "score_parts": {
+    "size": 2.1,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 148,
+   "both_days": 1,
+   "days": 4,
+   "pos": 27,
+   "divergence": false,
+   "rank": 14
+  },
+  {
+   "name": "레인보우로보틱스",
+   "code": "277810",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     181.9,
+     -3.6
+    ],
+    "12-22": [
+     38.6,
+     -182.5
+    ],
+    "12-23": [
+     77.0,
+     -34.1
+    ],
+    "12-24": [
+     49.8,
+     3.0
+    ]
+   },
+   "price": 537000,
+   "chg": 2.09,
+   "w52l": 298000,
+   "w52h": 979000,
+   "per": 7342.47,
+   "pbr": 77.69,
+   "div": null,
+   "eps": 73.0,
+   "cap": 10.4,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 60.6,
+   "score_parts": {
+    "size": 1.8,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 130,
+   "both_days": 1,
+   "days": 4,
+   "pos": 35,
+   "divergence": false,
+   "rank": 15
+  },
+  {
+   "name": "RFHIC",
+   "code": "218410",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     -21.9,
+     63.7
+    ],
+    "12-22": [
+     67.8,
+     -72.9
+    ],
+    "12-23": [
+     17.6,
+     11.8
+    ],
+    "12-24": [
+     9.8,
+     72.8
+    ]
+   },
+   "price": 89900,
+   "chg": 4.29,
+   "w52l": 32050,
+   "w52h": 126900,
+   "per": 79.31,
+   "pbr": 6.71,
+   "div": 0.45,
+   "eps": 1131.0,
+   "cap": 2.4,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 59.6,
+   "score_parts": {
+    "size": 2.1,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 10,
+    "risk": 10
+   },
+   "total_flow": 149,
+   "both_days": 2,
+   "days": 4,
+   "pos": 61,
+   "divergence": false,
+   "rank": 16
+  },
+  {
+   "name": "네오셈",
+   "code": "253590",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     -6.9,
+     -8.7
+    ],
+    "12-22": [
+     1.8,
+     -2.5
+    ],
+    "12-23": [
+     10.5,
+     -9.2
+    ],
+    "12-24": [
+     51.7,
+     10.7
+    ]
+   },
+   "price": 13430,
+   "chg": 6.5,
+   "w52l": 6700,
+   "w52h": 21400,
+   "per": 106.75,
+   "pbr": 4.8,
+   "div": 0.74,
+   "eps": 126.0,
+   "cap": 0.6,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 59.4,
+   "score_parts": {
+    "size": 0.7,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 47,
+   "both_days": 1,
+   "days": 4,
+   "pos": 46,
+   "divergence": false,
+   "rank": 17
+  },
+  {
+   "name": "주성엔지니어링",
+   "code": "036930",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     11.7,
+     147.8
+    ],
+    "12-22": [
+     -302.8,
+     -211.5
+    ],
+    "12-23": [
+     -50.9,
+     -44.0
+    ],
+    "12-24": [
+     60.5,
+     19.0
+    ]
+   },
+   "price": 141500,
+   "chg": -0.56,
+   "w52l": 27250,
+   "w52h": 284000,
+   "per": 181.82,
+   "pbr": 10.99,
+   "div": 0.04,
+   "eps": 781.0,
+   "cap": 6.6,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 57.5,
+   "score_parts": {
+    "size": 0.0,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 10,
+    "risk": 10
+   },
+   "total_flow": -370,
+   "both_days": 2,
+   "days": 4,
+   "pos": 44,
+   "divergence": false,
+   "rank": 18
+  },
+  {
+   "name": "지니언스",
+   "code": "263860",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     43.0,
+     -69.7
+    ],
+    "12-22": [
+     8.6,
+     -28.6
+    ],
+    "12-23": [
+     87.9,
+     24.8
+    ],
+    "12-24": [
+     163.9,
+     20.1
+    ]
+   },
+   "price": 75000,
+   "chg": 13.98,
+   "w52l": 11000,
+   "w52h": 78400,
+   "per": 86.51,
+   "pbr": 10.46,
+   "div": 0.4,
+   "eps": 867.0,
+   "cap": 0.7,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 51.0,
+   "score_parts": {
+    "size": 3.5,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 10,
+    "risk": 0
+   },
+   "total_flow": 250,
+   "both_days": 2,
+   "days": 4,
+   "pos": 95,
+   "divergence": false,
+   "rank": 19
+  },
+  {
+   "name": "보로노이",
+   "code": "310210",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     -24.3,
+     67.6
+    ],
+    "12-22": [
+     -23.3,
+     59.6
+    ],
+    "12-23": [
+     3.2,
+     39.1
+    ],
+    "12-24": [
+     119.9,
+     11.5
+    ]
+   },
+   "price": 205000,
+   "chg": -3.3,
+   "w52l": 90000,
+   "w52h": 375500,
+   "per": null,
+   "pbr": 36.1,
+   "div": null,
+   "eps": 0.0,
+   "cap": 3.8,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 51.0,
+   "score_parts": {
+    "size": 3.5,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 0,
+    "risk": 10
+   },
+   "total_flow": 253,
+   "both_days": 2,
+   "days": 4,
+   "pos": 40,
+   "divergence": false,
+   "rank": 20
+  },
+  {
+   "name": "안랩",
+   "code": "053800",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-21": [
+     -334.6,
+     -287.0
+    ],
+    "12-22": [
+     -30.8,
+     41.6
+    ],
+    "12-23": [
+     -111.1,
+     78.8
+    ],
+    "12-24": [
+     90.4,
+     234.9
+    ]
+   },
+   "price": 358000,
+   "chg": 1.99,
+   "w52l": 50800,
+   "w52h": 395000,
+   "per": 62.65,
+   "pbr": 8.61,
+   "div": 0.39,
+   "eps": 5714.0,
+   "cap": 4.0,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 43.8,
+   "score_parts": {
+    "size": 0.0,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 10,
+    "risk": 0
+   },
+   "total_flow": -318,
+   "both_days": 1,
+   "days": 4,
+   "pos": 89,
+   "divergence": false,
+   "rank": 21
+  },
+  {
+   "name": "코오롱인더",
+   "code": "120110",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     0.5,
+     -1.0
+    ],
+    "12-22": [
+     2.8,
+     -0.2
+    ],
+    "12-23": [
+     1.0,
+     -1.2
+    ],
+    "12-24": [
+     -2.7,
+     81.1
+    ]
+   },
+   "price": 37500,
+   "chg": 1.21,
+   "w52l": 32300,
+   "w52h": 104900,
+   "per": 166.0,
+   "pbr": 0.29,
+   "div": 3.48,
+   "eps": 225.0,
+   "cap": 1.1,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 41.1,
+   "score_parts": {
+    "size": 1.1,
+    "persist": 10.0,
+    "today": 5,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 80,
+   "both_days": 0,
+   "days": 4,
+   "pos": 7,
+   "divergence": false,
+   "rank": 22
+  },
+  {
+   "name": "삼성에피스홀딩스",
+   "code": "0126Z0",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-21": [
+     -26.0,
+     -2.4
+    ],
+    "12-22": [
+     170.5,
+     122.0
+    ],
+    "12-23": [
+     -86.8,
+     72.3
+    ],
+    "12-24": [
+     -37.4,
+     58.0
+    ]
+   },
+   "price": 410500,
+   "chg": -0.36,
+   "w52l": 297500,
+   "w52h": 773000,
+   "per": null,
+   "pbr": 1.77,
+   "div": null,
+   "eps": 0.0,
+   "cap": 10.2,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 37.5,
+   "score_parts": {
+    "size": 3.8,
+    "persist": 13.8,
+    "today": 5,
+    "quality": 5,
+    "risk": 10
+   },
+   "total_flow": 270,
+   "both_days": 1,
+   "days": 4,
+   "pos": 24,
+   "divergence": false,
+   "rank": 23
+  }
+ ],
+ "regime": {
+  "label": "정상",
+  "exposure": 100,
+  "emoji": "🟢",
+  "points": 0,
+  "reasons": []
+ }
+}
