@@ -9,254 +9,754 @@
  ],
  "stocks": [
   {
-   "name": "금호건설",
-   "code": "002990",
+   "name": "한화시스템",
+   "code": "272210",
    "mkt": "KOSPI",
    "flows": {
     "12-24": [
-     -0.4,
-     0.4
+     11.4,
+     22.4
     ],
     "12-28": [
-     15.1,
-     3.5
+     38.8,
+     46.3
     ],
     "12-29": [
-     44.0,
-     5.7
+     146.3,
+     171.5
     ],
     "12-30": [
-     12.5,
-     19.0
+     58.1,
+     36.0
     ]
    },
-   "price": 11870,
-   "chg": 6.27,
-   "w52l": 0,
-   "w52h": 19380,
-   "per": 6.61,
-   "pbr": 1.7,
-   "div": 1.72,
-   "eps": 1765.0,
-   "cap": 0.4,
+   "price": 81100,
+   "chg": 2.53,
+   "w52l": 43700,
+   "w52h": 184000,
+   "per": 63.02,
+   "pbr": 3.14,
+   "div": 0.62,
+   "eps": 1290.0,
+   "cap": 15.4,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 67.6,
+   "score_total": 82.4,
    "score_parts": {
-    "size": 1.4,
+    "size": 7.4,
+    "persist": 25.0,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 531,
+   "both_days": 4,
+   "days": 4,
+   "pos": 27,
+   "divergence": false,
+   "rank": 1
+  },
+  {
+   "name": "LG씨엔에스",
+   "code": "064400",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-24": [
+     466.6,
+     351.2
+    ],
+    "12-28": [
+     -172.2,
+     207.0
+    ],
+    "12-29": [
+     13.0,
+     -57.0
+    ],
+    "12-30": [
+     221.8,
+     10.7
+    ]
+   },
+   "price": 107200,
+   "chg": 3.88,
+   "w52l": 55400,
+   "w52h": 153300,
+   "per": 23.43,
+   "pbr": 3.52,
+   "div": 1.74,
+   "eps": 4549.0,
+   "cap": 10.3,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 82.0,
+   "score_parts": {
+    "size": 14.5,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 1041,
+   "both_days": 2,
+   "days": 4,
+   "pos": 53,
+   "divergence": false,
+   "rank": 2
+  },
+  {
+   "name": "에코프로비엠",
+   "code": "247540",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-24": [
+     24.9,
+     -43.6
+    ],
+    "12-28": [
+     34.1,
+     57.3
+    ],
+    "12-29": [
+     43.0,
+     120.0
+    ],
+    "12-30": [
+     16.7,
+     274.9
+    ]
+   },
+   "price": 114200,
+   "chg": 8.97,
+   "w52l": 75200,
+   "w52h": 255907,
+   "per": 289.17,
+   "pbr": 6.6,
+   "div": 0.09,
+   "eps": 397.0,
+   "cap": 12.4,
+   "warn": null,
+   "why": "코스닥 +5.5% 급반등일에 +9.1% 상승, 당일 기관 +153억. 52주 밴드 13% 낙폭과대 이차전지 소재주.",
+   "strategy": "우량주 필터는 통과했으나 PER 302배 — 업황 회복 확인 전 소액 참고만.",
+   "drop_why": null,
+   "score_total": 73.6,
+   "score_parts": {
+    "size": 7.3,
     "persist": 21.2,
     "today": 20,
     "quality": 15,
     "risk": 10
    },
-   "total_flow": 100,
+   "total_flow": 527,
    "both_days": 3,
    "days": 4,
-   "pos": 61,
+   "pos": 22,
    "divergence": false,
-   "rank": 1
+   "rank": 3
   },
   {
-   "name": "이녹스첨단소재",
-   "code": "272290",
+   "name": "삼성바이오로직스",
+   "code": "207940",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-24": [
+     37.2,
+     -28.3
+    ],
+    "12-28": [
+     -22.8,
+     198.1
+    ],
+    "12-29": [
+     -51.6,
+     48.4
+    ],
+    "12-30": [
+     149.6,
+     546.9
+    ]
+   },
+   "price": 1588000,
+   "chg": 8.4,
+   "w52l": 1150000,
+   "w52h": 1971704,
+   "per": 60.21,
+   "pbr": 9.95,
+   "div": null,
+   "eps": 26423.0,
+   "cap": 77.3,
+   "warn": null,
+   "why": "기관 4일 연속 순매수(소규모), 반등일 외국인 +174억 가세로 +5.3% 상승. 52주 밴드 22% 낙폭과대 바이오 대형주.",
+   "strategy": "수급 규모가 크지 않아 확신 낮음 — 낙폭과대 반등 관점 소분할.",
+   "drop_why": null,
+   "score_total": 70.9,
+   "score_parts": {
+    "size": 12.2,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 878,
+   "both_days": 1,
+   "days": 4,
+   "pos": 53,
+   "divergence": false,
+   "rank": 4
+  },
+  {
+   "name": "레인보우로보틱스",
+   "code": "277810",
    "mkt": "KOSDAQ",
    "flows": {
     "12-24": [
-     -10.6,
-     -0.6
+     49.8,
+     3.0
     ],
     "12-28": [
-     -5.8,
-     -2.7
+     58.6,
+     69.6
     ],
     "12-29": [
-     5.9,
-     2.1
+     -9.1,
+     -131.1
     ],
     "12-30": [
-     9.4,
-     3.7
+     62.3,
+     37.1
     ]
    },
-   "price": 15780,
-   "chg": 3.2,
-   "w52l": 13480,
-   "w52h": 44400,
-   "per": 5.13,
-   "pbr": 0.76,
-   "div": 2.21,
-   "eps": 3080.0,
-   "cap": 0.3,
+   "price": 559000,
+   "chg": 3.14,
+   "w52l": 298000,
+   "w52h": 979000,
+   "per": 7602.74,
+   "pbr": 80.45,
+   "div": null,
+   "eps": 73.0,
+   "cap": 10.8,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 62.5,
+   "score_total": 68.2,
    "score_parts": {
-    "size": 0.0,
+    "size": 1.9,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 15,
+    "risk": 10
+   },
+   "total_flow": 140,
+   "both_days": 3,
+   "days": 4,
+   "pos": 38,
+   "divergence": false,
+   "rank": 5
+  },
+  {
+   "name": "POSCO홀딩스",
+   "code": "005490",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-24": [
+     -13.7,
+     -48.2
+    ],
+    "12-28": [
+     -8.2,
+     -14.6
+    ],
+    "12-29": [
+     -6.5,
+     48.4
+    ],
+    "12-30": [
+     33.2,
+     217.5
+    ]
+   },
+   "price": 291500,
+   "chg": 3.37,
+   "w52l": 239500,
+   "w52h": 542000,
+   "per": 33.63,
+   "pbr": 0.4,
+   "div": 3.42,
+   "eps": 8697.0,
+   "cap": 23.2,
+   "warn": null,
+   "why": "52주 밴드 19% 낙폭과대 + PBR 0.43배 극단적 저평가. 7/9 외인 +354억, 7/10 쌍끌이 전환. 배당 3.2%.",
+   "strategy": "철강 업황 반전 신호는 아직 — 저평가·배당 방어력 보고 길게 분할 매수.",
+   "drop_why": null,
+   "score_total": 66.6,
+   "score_parts": {
+    "size": 2.9,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 20,
+    "risk": 10
+   },
+   "total_flow": 208,
+   "both_days": 1,
+   "days": 4,
+   "pos": 17,
+   "divergence": false,
+   "rank": 6
+  },
+  {
+   "name": "에코프로",
+   "code": "086520",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-24": [
+     -48.8,
+     -72.1
+    ],
+    "12-28": [
+     47.9,
+     43.7
+    ],
+    "12-29": [
+     172.4,
+     136.6
+    ],
+    "12-30": [
+     159.6,
+     193.9
+    ]
+   },
+   "price": 78700,
+   "chg": 7.81,
+   "w52l": 59800,
+   "w52h": 190000,
+   "per": null,
+   "pbr": 5.42,
+   "div": 0.19,
+   "eps": 0.0,
+   "cap": 10.7,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 65.0,
+   "score_parts": {
+    "size": 8.8,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 5,
+    "risk": 10
+   },
+   "total_flow": 633,
+   "both_days": 3,
+   "days": 4,
+   "pos": 15,
+   "divergence": false,
+   "rank": 7
+  },
+  {
+   "name": "JYP Ent.",
+   "code": "035900",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-24": [
+     2.5,
+     -0.7
+    ],
+    "12-28": [
+     18.7,
+     22.9
+    ],
+    "12-29": [
+     -9.3,
+     17.8
+    ],
+    "12-30": [
+     34.8,
+     81.0
+    ]
+   },
+   "price": 52800,
+   "chg": 8.75,
+   "w52l": 35850,
+   "w52h": 79800,
+   "per": 11.0,
+   "pbr": 2.85,
+   "div": 1.65,
+   "eps": 4846.0,
+   "cap": 1.9,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 64.8,
+   "score_parts": {
+    "size": 2.3,
     "persist": 17.5,
     "today": 20,
     "quality": 15,
     "risk": 10
    },
-   "total_flow": 1,
+   "total_flow": 168,
    "both_days": 2,
    "days": 4,
-   "pos": 7,
+   "pos": 39,
    "divergence": false,
-   "rank": 2
+   "rank": 8
   },
   {
-   "name": "SK디스커버리",
-   "code": "006120",
-   "mkt": "KOSPI",
+   "name": "미래에셋벤처투자",
+   "code": "100790",
+   "mkt": "KOSDAQ",
    "flows": {
     "12-24": [
-     21.4,
-     8.8
+     11.6,
+     0.7
     ],
     "12-28": [
-     11.0,
-     4.7
+     37.2,
+     10.5
     ],
     "12-29": [
-     23.5,
-     -7.8
+     -2.9,
+     3.4
     ],
     "12-30": [
-     14.3,
-     4.6
+     47.4,
+     24.0
     ]
    },
-   "price": 77200,
-   "chg": 0.39,
-   "w52l": 42750,
-   "w52h": 79300,
-   "per": 11.15,
-   "pbr": 0.49,
-   "div": 2.58,
-   "eps": 6961.0,
+   "price": 26900,
+   "chg": 9.57,
+   "w52l": 10000,
+   "w52h": 70700,
+   "per": 46.31,
+   "pbr": 3.78,
+   "div": null,
+   "eps": 582.0,
    "cap": 1.4,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 57.4,
+   "score_total": 63.1,
    "score_parts": {
-    "size": 1.1,
+    "size": 1.8,
     "persist": 21.2,
-    "today": 20,
-    "quality": 15,
-    "risk": 0
-   },
-   "total_flow": 80,
-   "both_days": 3,
-   "days": 4,
-   "pos": 94,
-   "divergence": false,
-   "rank": 3
-  },
-  {
-   "name": "케이씨텍",
-   "code": "281820",
-   "mkt": "KOSPI",
-   "flows": {
-    "12-24": [
-     -8.7,
-     33.1
-    ],
-    "12-28": [
-     -9.3,
-     42.0
-    ],
-    "12-29": [
-     3.3,
-     -36.0
-    ],
-    "12-30": [
-     4.4,
-     12.5
-    ]
-   },
-   "price": 103700,
-   "chg": -0.58,
-   "w52l": 36900,
-   "w52h": 134100,
-   "per": 38.46,
-   "pbr": 3.84,
-   "div": 0.44,
-   "eps": 2686.0,
-   "cap": 2.0,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 54.3,
-   "score_parts": {
-    "size": 0.6,
-    "persist": 13.8,
     "today": 20,
     "quality": 10,
     "risk": 10
    },
-   "total_flow": 41,
-   "both_days": 1,
+   "total_flow": 132,
+   "both_days": 3,
    "days": 4,
-   "pos": 69,
+   "pos": 28,
    "divergence": false,
-   "rank": 4
+   "rank": 9
   },
   {
-   "name": "LS에코에너지",
-   "code": "229640",
+   "name": "LG화학",
+   "code": "051910",
    "mkt": "KOSPI",
    "flows": {
     "12-24": [
-     -143.3,
-     -23.3
+     6.7,
+     14.9
     ],
     "12-28": [
-     -31.1,
-     78.6
+     -19.1,
+     95.2
     ],
     "12-29": [
-     -20.4,
-     -2.1
+     -10.1,
+     128.7
     ],
     "12-30": [
      23.5,
-     10.2
+     151.7
     ]
    },
-   "price": 58700,
-   "chg": 2.8,
-   "w52l": 32000,
-   "w52h": 109800,
-   "per": 42.18,
-   "pbr": 8.48,
-   "div": 0.43,
-   "eps": 1387.0,
-   "cap": 1.8,
+   "price": 287500,
+   "chg": 3.05,
+   "w52l": 187800,
+   "w52h": 437500,
+   "per": null,
+   "pbr": 0.69,
+   "div": 0.69,
+   "eps": 0.0,
+   "cap": 20.3,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 53.8,
+   "score_total": 62.9,
    "score_parts": {
-    "size": 0.0,
-    "persist": 13.8,
+    "size": 5.4,
+    "persist": 17.5,
     "today": 20,
     "quality": 10,
     "risk": 10
    },
-   "total_flow": -108,
+   "total_flow": 392,
+   "both_days": 2,
+   "days": 4,
+   "pos": 40,
+   "divergence": false,
+   "rank": 10
+  },
+  {
+   "name": "서진시스템",
+   "code": "178320",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-24": [
+     7.2,
+     -17.8
+    ],
+    "12-28": [
+     21.5,
+     3.5
+    ],
+    "12-29": [
+     286.7,
+     22.7
+    ],
+    "12-30": [
+     27.3,
+     86.4
+    ]
+   },
+   "price": 38000,
+   "chg": 8.11,
+   "w52l": 23350,
+   "w52h": 83300,
+   "per": null,
+   "pbr": 2.89,
+   "div": null,
+   "eps": 0.0,
+   "cap": 2.4,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 57.3,
+   "score_parts": {
+    "size": 6.1,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 0,
+    "risk": 10
+   },
+   "total_flow": 438,
+   "both_days": 3,
+   "days": 4,
+   "pos": 24,
+   "divergence": false,
+   "rank": 11
+  },
+  {
+   "name": "HMM",
+   "code": "011200",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-24": [
+     18.0,
+     -0.3
+    ],
+    "12-28": [
+     36.6,
+     -20.0
+    ],
+    "12-29": [
+     30.6,
+     -27.3
+    ],
+    "12-30": [
+     41.7,
+     157.0
+    ]
+   },
+   "price": 24550,
+   "chg": 4.03,
+   "w52l": 17910,
+   "w52h": 25100,
+   "per": 12.66,
+   "pbr": 0.88,
+   "div": 2.83,
+   "eps": 1951.0,
+   "cap": 23.3,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 57.0,
+   "score_parts": {
+    "size": 3.3,
+    "persist": 13.8,
+    "today": 20,
+    "quality": 20,
+    "risk": 0
+   },
+   "total_flow": 236,
    "both_days": 1,
    "days": 4,
-   "pos": 34,
+   "pos": 92,
    "divergence": false,
-   "rank": 5
+   "rank": 12
+  },
+  {
+   "name": "SK이노베이션",
+   "code": "096770",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-24": [
+     -39.8,
+     -65.9
+    ],
+    "12-28": [
+     30.8,
+     -5.8
+    ],
+    "12-29": [
+     81.9,
+     87.4
+    ],
+    "12-30": [
+     42.2,
+     36.3
+    ]
+   },
+   "price": 99400,
+   "chg": 2.79,
+   "w52l": 87700,
+   "w52h": 165400,
+   "per": null,
+   "pbr": 0.78,
+   "div": null,
+   "eps": 0.0,
+   "cap": 16.9,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 54.8,
+   "score_parts": {
+    "size": 2.3,
+    "persist": 17.5,
+    "today": 20,
+    "quality": 5,
+    "risk": 10
+   },
+   "total_flow": 167,
+   "both_days": 2,
+   "days": 4,
+   "pos": 15,
+   "divergence": false,
+   "rank": 13
+  },
+  {
+   "name": "셀트리온",
+   "code": "068270",
+   "mkt": "KOSPI",
+   "flows": {
+    "12-24": [
+     70.5,
+     -55.7
+    ],
+    "12-28": [
+     424.5,
+     557.2
+    ],
+    "12-29": [
+     -36.8,
+     92.7
+    ],
+    "12-30": [
+     -36.1,
+     491.4
+    ]
+   },
+   "price": 232000,
+   "chg": 3.57,
+   "w52l": 158500,
+   "w52h": 239244,
+   "per": 52.26,
+   "pbr": 3.1,
+   "div": 0.32,
+   "eps": 4449.0,
+   "cap": 54.0,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 54.7,
+   "score_parts": {
+    "size": 20.9,
+    "persist": 13.8,
+    "today": 5,
+    "quality": 15,
+    "risk": 0
+   },
+   "total_flow": 1508,
+   "both_days": 1,
+   "days": 4,
+   "pos": 91,
+   "divergence": false,
+   "rank": 14
+  },
+  {
+   "name": "태성",
+   "code": "323280",
+   "mkt": "KOSDAQ",
+   "flows": {
+    "12-24": [
+     -11.2,
+     -5.3
+    ],
+    "12-28": [
+     13.5,
+     5.4
+    ],
+    "12-29": [
+     25.1,
+     4.0
+    ],
+    "12-30": [
+     88.3,
+     27.5
+    ]
+   },
+   "price": 51800,
+   "chg": 6.47,
+   "w52l": 23800,
+   "w52h": 94000,
+   "per": null,
+   "pbr": 12.36,
+   "div": null,
+   "eps": 0.0,
+   "cap": 1.6,
+   "warn": null,
+   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
+   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
+   "drop_why": null,
+   "score_total": 53.3,
+   "score_parts": {
+    "size": 2.0,
+    "persist": 21.2,
+    "today": 20,
+    "quality": 0,
+    "risk": 10
+   },
+   "total_flow": 147,
+   "both_days": 3,
+   "days": 4,
+   "pos": 40,
+   "divergence": false,
+   "rank": 15
   },
   {
    "name": "라온시큐어",
@@ -306,107 +806,7 @@
    "days": 4,
    "pos": 84,
    "divergence": false,
-   "rank": 6
-  },
-  {
-   "name": "TCC스틸",
-   "code": "002710",
-   "mkt": "KOSPI",
-   "flows": {
-    "12-24": [
-     1.5,
-     0.1
-    ],
-    "12-28": [
-     1.3,
-     -0.5
-    ],
-    "12-29": [
-     9.6,
-     -1.7
-    ],
-    "12-30": [
-     9.8,
-     1.0
-    ]
-   },
-   "price": 10750,
-   "chg": 6.12,
-   "w52l": 6310,
-   "w52h": 22950,
-   "per": null,
-   "pbr": 1.15,
-   "div": 0.65,
-   "eps": 0.0,
-   "cap": 0.3,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 52.8,
-   "score_parts": {
-    "size": 0.3,
-    "persist": 17.5,
-    "today": 20,
-    "quality": 5,
-    "risk": 10
-   },
-   "total_flow": 21,
-   "both_days": 2,
-   "days": 4,
-   "pos": 27,
-   "divergence": false,
-   "rank": 7
-  },
-  {
-   "name": "애경케미칼",
-   "code": "161000",
-   "mkt": "KOSPI",
-   "flows": {
-    "12-24": [
-     1.1,
-     -0.3
-    ],
-    "12-28": [
-     2.2,
-     2.8
-    ],
-    "12-29": [
-     6.5,
-     0.0
-    ],
-    "12-30": [
-     7.2,
-     1.8
-    ]
-   },
-   "price": 10150,
-   "chg": 7.29,
-   "w52l": 7000,
-   "w52h": 19960,
-   "per": null,
-   "pbr": 0.69,
-   "div": 1.37,
-   "eps": 0.0,
-   "cap": 0.5,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 52.8,
-   "score_parts": {
-    "size": 0.3,
-    "persist": 17.5,
-    "today": 20,
-    "quality": 5,
-    "risk": 10
-   },
-   "total_flow": 21,
-   "both_days": 2,
-   "days": 4,
-   "pos": 24,
-   "divergence": false,
-   "rank": 8
+   "rank": 16
   },
   {
    "name": "드림시큐리티",
@@ -456,655 +856,255 @@
    "days": 4,
    "pos": 77,
    "divergence": false,
-   "rank": 9
-  },
-  {
-   "name": "HLB이노베이션",
-   "code": "024850",
-   "mkt": "KOSDAQ",
-   "flows": {
-    "12-24": [
-     -0.7,
-     -0.4
-    ],
-    "12-28": [
-     0.2,
-     1.3
-    ],
-    "12-29": [
-     4.5,
-     0.4
-    ],
-    "12-30": [
-     1.8,
-     9.1
-    ]
-   },
-   "price": 18010,
-   "chg": 11.38,
-   "w52l": 7106,
-   "w52h": 27720,
-   "per": null,
-   "pbr": 2.62,
-   "div": null,
-   "eps": 0.0,
-   "cap": 0.6,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 51.5,
-   "score_parts": {
-    "size": 0.2,
-    "persist": 21.2,
-    "today": 20,
-    "quality": 0,
-    "risk": 10
-   },
-   "total_flow": 16,
-   "both_days": 3,
-   "days": 4,
-   "pos": 53,
-   "divergence": false,
-   "rank": 10
-  },
-  {
-   "name": "GS건설",
-   "code": "006360",
-   "mkt": "KOSPI",
-   "flows": {
-    "12-24": [
-     18.0,
-     29.9
-    ],
-    "12-28": [
-     7.6,
-     -15.4
-    ],
-    "12-29": [
-     34.5,
-     51.2
-    ],
-    "12-30": [
-     -8.5,
-     18.7
-    ]
-   },
-   "price": 31800,
-   "chg": -0.62,
-   "w52l": 18220,
-   "w52h": 44850,
-   "per": 29.64,
-   "pbr": 0.56,
-   "div": 1.57,
-   "eps": 1073.0,
-   "cap": 2.7,
-   "warn": null,
-   "why": "후보 중 유일한 4일 연속 쌍끌이. 7/10 +8.9% 급등하며 건설주 동반 강세 주도. 증권가 목표주가 상향(삼성증권 45,000원) + 하반기 실적 개선(상저하고) 전망. 신규 분양(오산헤리티지자이 등) 모멘텀.",
-   "strategy": "수급 지속성 최상. 단기 급등분 소화 후 눌림목 분할 매수, PBR 0.56 저평가가 안전판.",
-   "drop_why": null,
-   "score_total": 49.4,
-   "score_parts": {
-    "size": 1.9,
-    "persist": 17.5,
-    "today": 5,
-    "quality": 15,
-    "risk": 10
-   },
-   "total_flow": 136,
-   "both_days": 2,
-   "days": 4,
-   "pos": 51,
-   "divergence": false,
-   "rank": 11
-  },
-  {
-   "name": "솔트룩스",
-   "code": "304100",
-   "mkt": "KOSDAQ",
-   "flows": {
-    "12-24": [
-     4.1,
-     0.0
-    ],
-    "12-28": [
-     2.6,
-     0.3
-    ],
-    "12-29": [
-     17.3,
-     -0.0
-    ],
-    "12-30": [
-     9.5,
-     0.3
-    ]
-   },
-   "price": 17950,
-   "chg": 1.24,
-   "w52l": 9760,
-   "w52h": 32600,
-   "per": null,
-   "pbr": 3.2,
-   "div": null,
-   "eps": 0.0,
-   "cap": 0.2,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 48.0,
-   "score_parts": {
-    "size": 0.5,
-    "persist": 17.5,
-    "today": 20,
-    "quality": 0,
-    "risk": 10
-   },
-   "total_flow": 34,
-   "both_days": 2,
-   "days": 4,
-   "pos": 36,
-   "divergence": false,
-   "rank": 12
-  },
-  {
-   "name": "코리안리",
-   "code": "003690",
-   "mkt": "KOSPI",
-   "flows": {
-    "12-24": [
-     1.1,
-     3.6
-    ],
-    "12-28": [
-     4.1,
-     1.9
-    ],
-    "12-29": [
-     3.9,
-     -2.7
-    ],
-    "12-30": [
-     -6.2,
-     6.4
-    ]
-   },
-   "price": 12520,
-   "chg": -0.71,
-   "w52l": 10700,
-   "w52h": 15660,
-   "per": 7.87,
-   "pbr": 0.6,
-   "div": 4.56,
-   "eps": 1587.0,
-   "cap": 2.2,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 47.7,
-   "score_parts": {
-    "size": 0.2,
-    "persist": 17.5,
-    "today": 5,
-    "quality": 15,
-    "risk": 10
-   },
-   "total_flow": 12,
-   "both_days": 2,
-   "days": 4,
-   "pos": 37,
-   "divergence": false,
-   "rank": 13
-  },
-  {
-   "name": "에스비비테크",
-   "code": "389500",
-   "mkt": "KOSDAQ",
-   "flows": {
-    "12-24": [
-     -1.8,
-     -0.0
-    ],
-    "12-28": [
-     -2.6,
-     -0.4
-    ],
-    "12-29": [
-     8.5,
-     0.3
-    ],
-    "12-30": [
-     6.9,
-     2.1
-    ]
-   },
-   "price": 52600,
-   "chg": 3.75,
-   "w52l": 24750,
-   "w52h": 115000,
-   "per": null,
-   "pbr": 26.34,
-   "div": null,
-   "eps": 0.0,
-   "cap": 0.3,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 47.7,
-   "score_parts": {
-    "size": 0.2,
-    "persist": 17.5,
-    "today": 20,
-    "quality": 0,
-    "risk": 10
-   },
-   "total_flow": 13,
-   "both_days": 2,
-   "days": 4,
-   "pos": 31,
-   "divergence": false,
-   "rank": 14
-  },
-  {
-   "name": "계룡건설",
-   "code": "013580",
-   "mkt": "KOSPI",
-   "flows": {
-    "12-24": [
-     3.3,
-     0.8
-    ],
-    "12-28": [
-     0.8,
-     4.0
-    ],
-    "12-29": [
-     7.8,
-     1.9
-    ],
-    "12-30": [
-     -4.1,
-     4.9
-    ]
-   },
-   "price": 29800,
-   "chg": 0.34,
-   "w52l": 16300,
-   "w52h": 33300,
-   "per": 2.64,
-   "pbr": 0.28,
-   "div": 2.35,
-   "eps": 11283.0,
-   "cap": 0.3,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 46.5,
-   "score_parts": {
-    "size": 0.3,
-    "persist": 21.2,
-    "today": 5,
-    "quality": 15,
-    "risk": 5
-   },
-   "total_flow": 19,
-   "both_days": 3,
-   "days": 4,
-   "pos": 79,
-   "divergence": false,
-   "rank": 15
-  },
-  {
-   "name": "코오롱티슈진",
-   "code": "950160",
-   "mkt": "KOSDAQ",
-   "flows": {
-    "12-24": [
-     0.1,
-     -0.2
-    ],
-    "12-28": [
-     7.8,
-     -0.3
-    ],
-    "12-29": [
-     14.0,
-     -0.4
-    ],
-    "12-30": [
-     24.6,
-     0.2
-    ]
-   },
-   "price": 11340,
-   "chg": 7.28,
-   "w52l": 8050,
-   "w52h": 149000,
-   "per": null,
-   "pbr": null,
-   "div": null,
-   "eps": null,
-   "cap": 0.0,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 44.4,
-   "score_parts": {
-    "size": 0.6,
-    "persist": 13.8,
-    "today": 20,
-    "quality": 0,
-    "risk": 10
-   },
-   "total_flow": 46,
-   "both_days": 1,
-   "days": 4,
-   "pos": 2,
-   "divergence": false,
-   "rank": 16
-  },
-  {
-   "name": "바이넥스",
-   "code": "053030",
-   "mkt": "KOSDAQ",
-   "flows": {
-    "12-24": [
-     0.3,
-     -0.5
-    ],
-    "12-28": [
-     5.5,
-     -0.1
-    ],
-    "12-29": [
-     5.1,
-     -0.0
-    ],
-    "12-30": [
-     10.5,
-     17.4
-    ]
-   },
-   "price": 11490,
-   "chg": 30.72,
-   "w52l": 5500,
-   "w52h": 16800,
-   "per": null,
-   "pbr": 1.95,
-   "div": null,
-   "eps": 0.0,
-   "cap": 0.4,
-   "warn": null,
-   "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
-   "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
-   "drop_why": null,
-   "score_total": 44.3,
-   "score_parts": {
-    "size": 0.5,
-    "persist": 13.8,
-    "today": 20,
-    "quality": 0,
-    "risk": 10
-   },
-   "total_flow": 38,
-   "both_days": 1,
-   "days": 4,
-   "pos": 53,
-   "divergence": false,
    "rank": 17
   },
   {
-   "name": "뷰노",
-   "code": "338220",
-   "mkt": "KOSDAQ",
+   "name": "하이브",
+   "code": "352820",
+   "mkt": "KOSPI",
    "flows": {
     "12-24": [
-     -2.0,
-     0.2
+     37.2,
+     -2.8
     ],
     "12-28": [
-     2.4,
-     0.0
+     7.7,
+     6.8
     ],
     "12-29": [
-     6.6,
-     0.0
+     12.8,
+     -0.4
     ],
     "12-30": [
-     7.5,
-     0.6
+     92.0,
+     114.4
     ]
    },
-   "price": 10380,
-   "chg": 26.43,
-   "w52l": 4235,
-   "w52h": 23750,
+   "price": 190200,
+   "chg": 7.95,
+   "w52l": 136500,
+   "w52h": 405500,
    "per": null,
-   "pbr": 4.02,
-   "div": null,
+   "pbr": 2.5,
+   "div": 0.26,
    "eps": 0.0,
-   "cap": 0.1,
+   "cap": 8.3,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 44.0,
+   "score_total": 51.2,
    "score_parts": {
-    "size": 0.2,
-    "persist": 13.8,
+    "size": 3.7,
+    "persist": 17.5,
     "today": 20,
     "quality": 0,
     "risk": 10
    },
-   "total_flow": 15,
-   "both_days": 1,
+   "total_flow": 268,
+   "both_days": 2,
    "days": 4,
-   "pos": 31,
+   "pos": 20,
    "divergence": false,
    "rank": 18
   },
   {
-   "name": "지씨지놈",
-   "code": "340450",
+   "name": "스피어",
+   "code": "347700",
    "mkt": "KOSDAQ",
    "flows": {
     "12-24": [
-     -31.6,
-     1.3
+     -82.1,
+     12.8
     ],
     "12-28": [
-     -36.5,
-     26.1
+     28.5,
+     7.9
     ],
     "12-29": [
-     21.5,
-     -4.4
+     153.5,
+     109.9
     ],
     "12-30": [
-     2.6,
-     22.3
+     -57.7,
+     103.5
     ]
    },
-   "price": 14990,
-   "chg": 8.62,
-   "w52l": 4100,
-   "w52h": 16470,
-   "per": 80.59,
-   "pbr": 4.5,
+   "price": 31600,
+   "chg": 0.16,
+   "w52l": 0,
+   "w52h": 57300,
+   "per": 6310.0,
+   "pbr": 21.26,
    "div": null,
-   "eps": 185.0,
-   "cap": 0.4,
+   "eps": 5.0,
+   "cap": 1.6,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 43.8,
+   "score_total": 46.3,
    "score_parts": {
-    "size": 0.0,
-    "persist": 13.8,
-    "today": 20,
+    "size": 3.8,
+    "persist": 17.5,
+    "today": 5,
     "quality": 10,
-    "risk": 0
+    "risk": 10
    },
-   "total_flow": 1,
-   "both_days": 1,
+   "total_flow": 276,
+   "both_days": 2,
    "days": 4,
-   "pos": 88,
+   "pos": 55,
    "divergence": false,
    "rank": 19
   },
   {
-   "name": "SK이터닉스",
-   "code": "475150",
-   "mkt": "KOSPI",
+   "name": "대주전자재료",
+   "code": "078600",
+   "mkt": "KOSDAQ",
    "flows": {
     "12-24": [
-     -2.8,
-     -0.2
+     8.1,
+     -3.9
     ],
     "12-28": [
-     39.7,
-     7.7
+     38.0,
+     57.4
     ],
     "12-29": [
-     9.5,
-     14.9
+     -8.8,
+     85.7
     ],
     "12-30": [
-     -31.1,
-     39.0
+     -27.1,
+     130.7
     ]
    },
-   "price": 37900,
-   "chg": 1.34,
-   "w52l": 18840,
-   "w52h": 87700,
-   "per": 41.82,
-   "pbr": 4.71,
-   "div": null,
-   "eps": 911.0,
-   "cap": 1.3,
+   "price": 120400,
+   "chg": 5.43,
+   "w52l": 58900,
+   "w52h": 183300,
+   "per": 88.02,
+   "pbr": 7.23,
+   "div": 0.08,
+   "eps": 1377.0,
+   "cap": 1.9,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 43.6,
+   "score_total": 42.6,
    "score_parts": {
-    "size": 1.1,
-    "persist": 17.5,
+    "size": 3.9,
+    "persist": 13.8,
     "today": 5,
     "quality": 10,
     "risk": 10
    },
-   "total_flow": 77,
-   "both_days": 2,
+   "total_flow": 280,
+   "both_days": 1,
    "days": 4,
-   "pos": 28,
+   "pos": 49,
    "divergence": false,
    "rank": 20
   },
   {
-   "name": "제주항공",
-   "code": "089590",
+   "name": "LG에너지솔루션",
+   "code": "373220",
    "mkt": "KOSPI",
    "flows": {
     "12-24": [
-     0.8,
-     -2.5
+     124.9,
+     -227.6
     ],
     "12-28": [
-     -14.6,
-     22.9
+     7.3,
+     62.2
     ],
     "12-29": [
-     -0.8,
-     -5.3
+     -50.2,
+     95.3
     ],
     "12-30": [
-     1.7,
-     6.0
+     -79.8,
+     263.0
     ]
    },
-   "price": 9800,
-   "chg": 3.7,
-   "w52l": 3985,
-   "w52h": 11650,
+   "price": 365000,
+   "chg": 3.55,
+   "w52l": 286000,
+   "w52h": 497500,
    "per": null,
-   "pbr": 2.86,
+   "pbr": 4.25,
    "div": null,
    "eps": 0.0,
-   "cap": 0.8,
+   "cap": 85.9,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 38.9,
+   "score_total": 36.5,
    "score_parts": {
-    "size": 0.1,
+    "size": 2.7,
     "persist": 13.8,
-    "today": 20,
-    "quality": 0,
-    "risk": 5
+    "today": 5,
+    "quality": 5,
+    "risk": 10
    },
-   "total_flow": 8,
+   "total_flow": 195,
    "both_days": 1,
    "days": 4,
-   "pos": 76,
+   "pos": 37,
    "divergence": false,
    "rank": 21
   },
   {
-   "name": "롯데에너지머티리얼즈",
-   "code": "020150",
-   "mkt": "KOSPI",
+   "name": "나노신소재",
+   "code": "121600",
+   "mkt": "KOSDAQ",
    "flows": {
     "12-24": [
-     7.2,
-     -6.1
+     0.1,
+     -6.3
     ],
     "12-28": [
-     9.3,
-     17.5
+     54.9,
+     102.0
     ],
     "12-29": [
-     32.4,
-     12.1
+     -21.9,
+     50.7
     ],
     "12-30": [
-     -1.5,
-     36.4
+     -32.0,
+     117.2
     ]
    },
-   "price": 51000,
-   "chg": 4.83,
-   "w52l": 22600,
-   "w52h": 83100,
-   "per": null,
-   "pbr": 1.63,
-   "div": null,
-   "eps": 0.0,
-   "cap": 2.7,
+   "price": 96200,
+   "chg": 6.77,
+   "w52l": 33200,
+   "w52h": 97400,
+   "per": 713.24,
+   "pbr": 4.7,
+   "div": 0.26,
+   "eps": 136.0,
+   "cap": 1.2,
    "warn": null,
    "why": "(뉴스 분석 미작성 — CLAUDE.md의 뉴스 분석 단계 수행)",
    "strategy": "분할 매수 원칙. 상세 전략은 뉴스 분석 후 작성.",
    "drop_why": null,
-   "score_total": 34.0,
+   "score_total": 32.4,
    "score_parts": {
-    "size": 1.5,
-    "persist": 17.5,
+    "size": 3.7,
+    "persist": 13.8,
     "today": 5,
-    "quality": 0,
-    "risk": 10
+    "quality": 10,
+    "risk": 0
    },
-   "total_flow": 107,
-   "both_days": 2,
+   "total_flow": 265,
+   "both_days": 1,
    "days": 4,
-   "pos": 47,
+   "pos": 98,
    "divergence": false,
    "rank": 22
   }
